@@ -1,0 +1,2 @@
+fruits=['apple','mango','kela','santara','lundjamun']
+print(fruits)
